@@ -19,8 +19,7 @@
     <StartupObject />
     <RootNamespace>WeifenLuo.WinFormsUI</RootNamespace>
     <AssemblyName>WeifenLuo.WinFormsUI.Docking.ThemeVS2005</AssemblyName>
-    <SignAssembly>true</SignAssembly>
-    <AssemblyOriginatorKeyFile>dockpanelsuite.snk</AssemblyOriginatorKeyFile>
+    <SignAssembly>false</SignAssembly>
     <EnableDefaultItems>false</EnableDefaultItems>
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
   </PropertyGroup>
@@ -59,12 +58,6 @@
     <Compile Include="ThemeVS2005\VS2005DockWindowFactory.cs" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="dockpanelsuite.snk" />
-    <None Include="license.txt">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </None>
-  </ItemGroup>
-  <ItemGroup>
     <ProjectReference Include="WinFormsUI.csproj">
       <Project>{C75532C4-765B-418E-B09B-46D36B2ABDB1}</Project>
       <Name>WinFormsUI</Name>
@@ -84,74 +77,28 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="ThemeVS2005\Resources\DockIndicator_PaneDiamond.png" />
-  </ItemGroup>
-  <ItemGroup>
     <None Include="ThemeVS2005\Resources\DockIndicator_PaneDiamond_Bottom.png" />
-  </ItemGroup>
-  <ItemGroup>
     <None Include="ThemeVS2005\Resources\Dockindicator_PaneDiamond_Fill.png" />
-  </ItemGroup>
-  <ItemGroup>
     <None Include="ThemeVS2005\Resources\DockIndicator_PaneDiamond_Hotspot.png" />
-  </ItemGroup>
-  <ItemGroup>
     <None Include="ThemeVS2005\Resources\DockIndicator_PaneDiamond_HotspotIndex.png" />
-  </ItemGroup>
-  <ItemGroup>
     <None Include="ThemeVS2005\Resources\DockIndicator_PaneDiamond_HotspotIndex_VS2012.png" />
-  </ItemGroup>
-  <ItemGroup>
     <None Include="ThemeVS2005\Resources\DockIndicator_PaneDiamond_Left.png" />
-  </ItemGroup>
-  <ItemGroup>
     <None Include="ThemeVS2005\Resources\DockIndicator_PaneDiamond_Right.png" />
-  </ItemGroup>
-  <ItemGroup>
     <None Include="ThemeVS2005\Resources\DockIndicator_PaneDiamond_Top.png" />
-  </ItemGroup>
-  <ItemGroup>
     <None Include="ThemeVS2005\Resources\DockIndicator_PanelBottom.png" />
-  </ItemGroup>
-  <ItemGroup>
     <None Include="ThemeVS2005\Resources\DockIndicator_PanelBottom_Active.png" />
-  </ItemGroup>
-  <ItemGroup>
     <None Include="ThemeVS2005\Resources\DockIndicator_PanelFill.png" />
-  </ItemGroup>
-  <ItemGroup>
     <None Include="ThemeVS2005\Resources\DockIndicator_PanelFill_Active.png" />
-  </ItemGroup>
-  <ItemGroup>
     <None Include="ThemeVS2005\Resources\DockIndicator_PanelLeft.png" />
-  </ItemGroup>
-  <ItemGroup>
     <None Include="ThemeVS2005\Resources\DockIndicator_PanelLeft_Active.png" />
-  </ItemGroup>
-  <ItemGroup>
     <None Include="ThemeVS2005\Resources\DockIndicator_PanelRight.png" />
-  </ItemGroup>
-  <ItemGroup>
     <None Include="ThemeVS2005\Resources\DockIndicator_PanelRight_Active.png" />
-  </ItemGroup>
-  <ItemGroup>
     <None Include="ThemeVS2005\Resources\DockIndicator_PanelTop.png" />
-  </ItemGroup>
-  <ItemGroup>
     <None Include="ThemeVS2005\Resources\DockIndicator_PanelTop_Active.png" />
-  </ItemGroup>
-  <ItemGroup>
     <None Include="ThemeVS2005\Resources\DockPane_AutoHide.png" />
-  </ItemGroup>
-  <ItemGroup>
     <None Include="ThemeVS2005\Resources\DockPane_Close.png" />
-  </ItemGroup>
-  <ItemGroup>
     <None Include="ThemeVS2005\Resources\DockPane_Dock.png" />
-  </ItemGroup>
-  <ItemGroup>
     <None Include="ThemeVS2005\Resources\DockPane_Option.png" />
-  </ItemGroup>
-  <ItemGroup>
     <None Include="ThemeVS2005\Resources\DockPane_OptionOverflow.png" />
   </ItemGroup>
 

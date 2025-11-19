@@ -18,11 +18,6 @@
     <EmbeddedResource Include="Resources\DockPanel.xml" />
   </ItemGroup>
   <ItemGroup>
-    <None Update="license.txt">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </None>
-  </ItemGroup>
-  <ItemGroup>
     <Content Include="Images\Logo.ico" />
     <Content Include="Images\SplashScreen.png" />
     <Content Include="Logo.ico" />

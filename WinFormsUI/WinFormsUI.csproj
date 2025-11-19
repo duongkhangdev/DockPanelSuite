@@ -26,8 +26,8 @@
     <StartupObject />
     <RootNamespace>WeifenLuo.WinFormsUI</RootNamespace>
     <AssemblyName>WeifenLuo.WinFormsUI.Docking</AssemblyName>
-    <SignAssembly>true</SignAssembly>
-    <AssemblyOriginatorKeyFile>dockpanelsuite.snk</AssemblyOriginatorKeyFile>
+    <!-- Removed strong-name signing -->
+    <SignAssembly>false</SignAssembly>
     <EnableDefaultItems>false</EnableDefaultItems>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
@@ -53,6 +53,7 @@
       <SubType>Component</SubType>
     </Compile>
     <Compile Include="Docking\DrawingRoutines.cs" />
+    <Compile Include="Docking\Enums\CenterTo.cs" />
     <Compile Include="Docking\IImageService.cs" />
     <Compile Include="Docking\InertButtonBase.cs">
       <SubType>Component</SubType>
